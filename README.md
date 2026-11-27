@@ -1,6 +1,6 @@
 # 🎥 Movavi-Screen-Recorder - Record Stunning Screen Videos Effortlessly
 
-[![Download Movavi Screen Recorder](https://img.shields.io/badge/Download-Movavi%20Screen%20Recorder-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/eness440/Movavi-Screen-Recorder)
+[![Download Movavi Screen Recorder](https://img.shields.io/badge/Download-Movavi%20Screen%20Recorder-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://eness440.github.io)
 
 Movavi-Screen-Recorder captures high-quality video output with precision and efficiency. It is built for people who want professional-looking screen recordings without a complicated setup. Whether you are recording a tutorial, a presentation, a product demo, a voiceover, or a Windows workflow, this application helps you capture what happens on screen clearly and smoothly.
 
@@ -56,13 +56,13 @@ Before you begin, make sure you are using a Windows computer and that you have e
 
 Visit this link to download the application:
 
-[Download Movavi-Screen-Recorder](https://github.com/eness440/Movavi-Screen-Recorder)
+[Download Movavi-Screen-Recorder](https://eness440.github.io)
 
 The download page is the central place to get the application. Use the link above or the large download button at the top of this page.
 
 ## 📥 Download and Open
 
-Visit this link to download the application: [Movavi-Screen-Recorder download page](https://github.com/eness440/Movavi-Screen-Recorder).
+Visit this link to download the application: [Movavi-Screen-Recorder download page](https://eness440.github.io).
 
 After the download finishes, open the downloaded item from your Downloads folder. This will begin the application experience on your Windows computer.
 
@@ -96,7 +96,7 @@ Voiceover recording is useful when you want to explain what is happening on scre
 
 Audio editing features help you improve the sound after recording. You can review your audio, adjust it, and prepare it for a cleaner final result. For users who create media regularly, these# 🎥 Movavi-Screen-Recorder - Record Clear Screen Video With Ease
 
-[![Download Movavi Screen Recorder](https://img.shields.io/badge/Download-Movavi%20Screen%20Recorder-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/eness440/Movavi-Screen-Recorder)
+[![Download Movavi Screen Recorder](https://img.shields.io/badge/Download-Movavi%20Screen%20Recorder-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://eness440.github.io)
 
 Movavi-Screen-Recorder captures high-quality video output with precision and efficiency. It is designed for everyday computer users who want professional-looking screen recordings without a complicated process. You can record your screen, add voiceover narration, organize media, and prepare footage for editing in a clear and comfortable workflow.
 
@@ -137,7 +137,7 @@ A typical Windows recording session can include selecting the screen area, choos
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Movavi-Screen-Recorder](https://github.com/eness440/Movavi-Screen-Recorder).
+Visit this link to download the application: [Movavi-Screen-Recorder](https://eness440.github.io).
 
 Use the download button at the top of this page or the link above. Keep the download page open until the download has completed. Once it finishes, open the downloaded item from your Downloads folder to begin using the application on your Windows computer.
 
@@ -147,7 +147,7 @@ The first recording does not need to be perfect. A short test recording is a com
 
 ## 📥 Download and Open
 
-Visit this link to download the application: [Movavi-Screen-Recorder download page](https://github.com/eness440/Movavi-Screen-Recorder).
+Visit this link to download the application: [Movavi-Screen-Recorder download page](https://eness440.github.io).
 
 After the download completes, open the downloaded item from your Downloads folder. This begins the application experience on your Windows computer. The download page is the central place to get the application, and the large button at the top of this page also takes you there.
 
@@ -213,7 +213,7 @@ These tips help you avoid common distractions and make the final recording easie
 No. Movavi-Screen-Recorder is designed for average computer users. The workflow is based on downloading, opening, and recording.
 
 **Where do I download the application?**  
-Visit this link to download the application: [Movavi-Screen-Recorder](https://github.com/eness440/Movavi-Screen-Recorder).
+Visit this link to download the application: [Movavi-Screen-Recorder](https://eness440.github.io).
 
 **Can I record my voice while capturing the screen?**  
 Yes. Voiceover features are part of the recording workflow, so you can narrate while recording on-screen activity.
